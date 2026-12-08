@@ -1,31 +1,23 @@
 {
-  "gerado_em": "2026-12-08T04:00:24.854Z",
+  "gerado_em": "2026-12-08T23:05:49.252Z",
   "indicadores": [
     {
       "id": "ibov",
       "rotulo": "Ibovespa",
-      "valor": 168866.78,
-      "variacao": -5.316134747796443,
+      "valor": 167726.17,
+      "variacao": -3.9539543380041273,
       "formato": "pontos"
     },
     {
       "id": "ifix",
       "rotulo": "IFIX",
-      "valor": 3584.52,
-      "variacao": -0.1887895748057862,
+      "valor": 3569.49,
+      "variacao": -0.4193030029125295,
       "formato": "pontos"
     },
     {
       "id": "selic",
       "rotulo": "Selic",
-      "valor": 13.649989315282562,
-      "variacao": null,
-      "formato": "percent",
-      "nota": "a.a."
-    },
-    {
-      "id": "cdi",
-      "rotulo": "CDI",
       "valor": 13.649989315282562,
       "variacao": null,
       "formato": "percent",
@@ -41,6 +33,7 @@
     }
   ],
   "falhas": [
-    "HTTP 429 em https://economia.awesomeapi.com.br/last/USD-BRL"
+    "HTTP 429 em https://economia.awesomeapi.com.br/last/USD-BRL",
+    "HTTP 304 em https://api.bcb.gov.br/dados/serie/bcdata.sgs.12/dados/ultimos/1?formato=json"
   ]
 }
