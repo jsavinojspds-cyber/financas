@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-12-08T23:05:49.252Z",
+  "gerado_em": "2026-12-09T01:11:22.232Z",
   "indicadores": [
     {
       "id": "ibov",
@@ -24,6 +24,14 @@
       "nota": "a.a."
     },
     {
+      "id": "cdi",
+      "rotulo": "CDI",
+      "valor": 13.649989315282562,
+      "variacao": null,
+      "formato": "percent",
+      "nota": "a.a."
+    },
+    {
       "id": "ipca",
       "rotulo": "IPCA",
       "valor": 0.14,
@@ -33,7 +41,6 @@
     }
   ],
   "falhas": [
-    "HTTP 429 em https://economia.awesomeapi.com.br/last/USD-BRL",
-    "HTTP 304 em https://api.bcb.gov.br/dados/serie/bcdata.sgs.12/dados/ultimos/1?formato=json"
+    "HTTP 429 em https://economia.awesomeapi.com.br/last/USD-BRL"
   ]
 }
