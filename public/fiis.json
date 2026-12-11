@@ -1,21 +1,6 @@
 {
-  "gerado_em": "2026-12-11T05:17:13.510Z",
+  "gerado_em": "2026-12-11T07:28:42.271Z",
   "cotacoes": {
-    "GGRC11": {
-      "preco": 8.04,
-      "variacao": -0.6180469715698481,
-      "nome": "FII GGR ZAG CI  ER"
-    },
-    "VILG11": {
-      "preco": 87.52,
-      "variacao": -0.9954751131221828,
-      "nome": "FII VINCI LGCI  ER"
-    },
-    "LVBI11": {
-      "preco": 99.77,
-      "variacao": -1.6171975150379654,
-      "nome": "FII LVBI VBICI  ER"
-    },
     "BTLG11": {
       "preco": 95.9,
       "variacao": -0.4773765047737586,
@@ -26,10 +11,25 @@
       "variacao": -1.7763479963633964,
       "nome": "FII HGLG PAXCI  ER"
     },
+    "LVBI11": {
+      "preco": 99.77,
+      "variacao": -1.6171975150379654,
+      "nome": "FII LVBI VBICI  ER"
+    },
     "XPLG11": {
       "preco": 87.76,
       "variacao": -0.19333560786989845,
       "nome": "FII XP LOG  CI  ER"
+    },
+    "VILG11": {
+      "preco": 87.52,
+      "variacao": -0.9954751131221828,
+      "nome": "FII VINCI LGCI  ER"
+    },
+    "GGRC11": {
+      "preco": 8.04,
+      "variacao": -0.6180469715698481,
+      "nome": "FII GGR ZAG CI  ER"
     },
     "XPML11": {
       "preco": 86.5,
@@ -41,11 +41,6 @@
       "variacao": -1.4208909370199685,
       "nome": "FII HSI MALLCI  ER"
     },
-    "HGBS11": {
-      "preco": 17.17,
-      "variacao": -2.220956719817751,
-      "nome": "FII HEDGEBS CI  ER"
-    },
     "KNRI11": {
       "preco": 146.5,
       "variacao": -0.6846993424174571,
@@ -56,50 +51,60 @@
       "variacao": -2.3007063572149358,
       "nome": "FII VINCI SCCI  ER"
     },
+    "TRXF11": {
+      "preco": 50,
+      "variacao": -5.926622765757288,
+      "nome": "FII TRX REALCI  ER"
+    },
+    "HGBS11": {
+      "preco": 17.17,
+      "variacao": -2.220956719817751,
+      "nome": "FII HEDGEBS CI  ER"
+    },
     "PVBI11": {
       "preco": 59.69,
       "variacao": -2.5628468821416917,
       "nome": "FII PVBI VBICI  ER"
-    },
-    "HGRE11": {
-      "preco": 107.83,
-      "variacao": -1.3990490124359922,
-      "nome": "FII HGRE PAXCI  ER"
     },
     "RCRB11": {
       "preco": 129.39,
       "variacao": 0.2556950255694902,
       "nome": "FII RIOB RC CI  ER"
     },
-    "TRXF11": {
-      "preco": 50,
-      "variacao": -5.926622765757288,
-      "nome": "FII TRX REALCI  ER"
-    },
-    "JSRE11": {
-      "preco": 57.71,
-      "variacao": -1.8537414965986332,
-      "nome": "FII JS REAL CI  ER"
-    },
-    "BRCR11": {
-      "preco": 38.9,
-      "variacao": -2.3103967855349112,
-      "nome": "FII BC FUND CI"
+    "HGRE11": {
+      "preco": 107.83,
+      "variacao": -1.3990490124359922,
+      "nome": "FII HGRE PAXCI  ER"
     },
     "MXRF11": {
       "preco": 8.5,
       "variacao": -3.409090909090917,
       "nome": "FII MAXI RENCI  ER"
     },
-    "IRDM11": {
-      "preco": 58.5,
-      "variacao": 2.183584600147779,
-      "nome": "FII IRIDIUM CI  ER"
+    "JSRE11": {
+      "preco": 57.71,
+      "variacao": -1.8537414965986332,
+      "nome": "FII JS REAL CI  ER"
+    },
+    "KNCR11": {
+      "preco": 101.93,
+      "variacao": -0.2251370399373432,
+      "nome": "FII KINEA RICI  ER"
+    },
+    "BRCR11": {
+      "preco": 38.9,
+      "variacao": -2.3103967855349112,
+      "nome": "FII BC FUND CI"
     },
     "KNIP11": {
       "preco": 86.2,
       "variacao": -0.17371163867978168,
       "nome": "FII KINEA IPCI  ER"
+    },
+    "IRDM11": {
+      "preco": 58.5,
+      "variacao": 2.183584600147779,
+      "nome": "FII IRIDIUM CI  ER"
     },
     "RECR11": {
       "preco": 64.34,
@@ -111,11 +116,6 @@
       "variacao": -2.745664739884386,
       "nome": "FII CAPI SECCI"
     },
-    "KNCR11": {
-      "preco": 101.93,
-      "variacao": -0.2251370399373432,
-      "nome": "FII KINEA RICI  ER"
-    },
     "VGIP11": {
       "preco": 63.06,
       "variacao": -0.6146572104018921,
@@ -125,6 +125,16 @@
       "preco": 85.59,
       "variacao": -3.8638661125463303,
       "nome": "FII HGCR PAXCI  ER"
+    },
+    "KNSC11": {
+      "preco": 8.07,
+      "variacao": -3.353293413173645,
+      "nome": "FII KINEA SCCI  ER"
+    },
+    "DEVA11": {
+      "preco": 12.92,
+      "variacao": -7.2505384063173,
+      "nome": "FII DEVANT  CI"
     },
     "KNHY11": {
       "preco": 89.66,
@@ -136,40 +146,20 @@
       "variacao": -1.253132832080207,
       "nome": "FII VALOR HECI  ER"
     },
-    "DEVA11": {
-      "preco": 12.92,
-      "variacao": -7.2505384063173,
-      "nome": "FII DEVANT  CI"
-    },
-    "RBRF11": {
-      "preco": 6.65,
-      "variacao": 0,
-      "nome": "FII RBRALPHACI"
-    },
-    "KNSC11": {
-      "preco": 8.07,
-      "variacao": -3.353293413173645,
-      "nome": "FII KINEA SCCI  ER"
+    "HFOF11": {
+      "preco": 5.35,
+      "variacao": -4.634581105169352,
+      "nome": "FII HTOPFOF3CI  ER"
     },
     "XPSF11": {
       "preco": 5.81,
       "variacao": -1.0221465076661072,
       "nome": "FII XP SELECCI  ER"
     },
-    "HFOF11": {
-      "preco": 5.35,
-      "variacao": -4.634581105169352,
-      "nome": "FII HTOPFOF3CI  ER"
-    },
-    "RBRP11": {
-      "preco": 47.5,
-      "variacao": -2.2633744855967106,
-      "nome": "FII RBRP PAXCI"
-    },
-    "ALZR11": {
-      "preco": 9.72,
-      "variacao": -0.30769230769230116,
-      "nome": "FII ALIANZA CI"
+    "RBRF11": {
+      "preco": 6.65,
+      "variacao": 0,
+      "nome": "FII RBRALPHACI"
     },
     "HGRU11": {
       "preco": 113,
@@ -181,30 +171,40 @@
       "variacao": -0.8746355685131132,
       "nome": "FII KINEAFOFCI  ER"
     },
-    "RZTR11": {
-      "preco": 65.27,
-      "variacao": -5.556359427000439,
-      "nome": "FII RIZA TX CI  ER"
+    "RBRP11": {
+      "preco": 47.5,
+      "variacao": -2.2633744855967106,
+      "nome": "FII RBRP PAXCI"
+    },
+    "ALZR11": {
+      "preco": 9.72,
+      "variacao": -0.30769230769230116,
+      "nome": "FII ALIANZA CI"
+    },
+    "VINO11": {
+      "preco": 3.85,
+      "variacao": -0.7731958762886548,
+      "nome": "FII VINCI OFCI  ER"
     },
     "TGAR11": {
       "preco": 29.26,
       "variacao": -3.78165077277211,
       "nome": "FII TG ATIVOCI  ER"
     },
-    "BTCI11": {
-      "preco": 7.66,
-      "variacao": -3.768844221105525,
-      "nome": "FII BTG CRI CI"
-    },
     "MCCI11": {
       "preco": 87.6,
       "variacao": -3.3112582781456954,
       "nome": "FII MAUA    CI"
     },
-    "VINO11": {
-      "preco": 3.85,
-      "variacao": -0.7731958762886548,
-      "nome": "FII VINCI OFCI  ER"
+    "RZTR11": {
+      "preco": 65.27,
+      "variacao": -5.556359427000439,
+      "nome": "FII RIZA TX CI  ER"
+    },
+    "BTCI11": {
+      "preco": 7.66,
+      "variacao": -3.768844221105525,
+      "nome": "FII BTG CRI CI"
     },
     "AFHI11": {
       "preco": 92.94,
