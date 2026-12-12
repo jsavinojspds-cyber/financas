@@ -1,18 +1,18 @@
 {
-  "gerado_em": "2026-12-11T07:28:41.171Z",
+  "gerado_em": "2026-12-12T05:06:11.688Z",
   "indicadores": [
     {
       "id": "ibov",
       "rotulo": "Ibovespa",
-      "valor": 165566.44,
-      "variacao": -3.0090625237986433,
+      "valor": 165174.38,
+      "variacao": -3.0012156091258744,
       "formato": "pontos"
     },
     {
       "id": "ifix",
       "rotulo": "IFIX",
-      "valor": 3514.7,
-      "variacao": -0.8345841750651861,
+      "valor": 3506.56,
+      "variacao": -0.23159871397273943,
       "formato": "pontos"
     },
     {
@@ -34,7 +34,7 @@
     {
       "id": "ipca",
       "rotulo": "IPCA",
-      "valor": 0.14,
+      "valor": 0.36,
       "variacao": null,
       "formato": "percent",
       "nota": "no mês"
