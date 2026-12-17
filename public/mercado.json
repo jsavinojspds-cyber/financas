@@ -1,18 +1,18 @@
 {
-  "gerado_em": "2026-12-16T22:30:16.610Z",
+  "gerado_em": "2026-12-17T17:38:44.482Z",
   "indicadores": [
     {
       "id": "ibov",
       "rotulo": "Ibovespa",
-      "valor": 163610,
-      "variacao": -2.677976587037213,
+      "valor": 165239.39,
+      "variacao": -0.19726876291025092,
       "formato": "pontos"
     },
     {
       "id": "ifix",
       "rotulo": "IFIX",
-      "valor": 3453.31,
-      "variacao": -0.5153837289698051,
+      "valor": 3425.59,
+      "variacao": -0.8027081264062538,
       "formato": "pontos"
     },
     {
